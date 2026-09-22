@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roadmap — Struggle Map</title>
+<meta name="description" content="Planned improvements and features for Struggle Map — filtering, UI, performance and collaboration.">
+
+<!-- Set theme before first paint to avoid a flash -->
+<!-- Set theme before first paint to avoid a flash -->
+<script src="js/lightmode.js"></script>
+
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/info.css">
+</head>
+<body class="page">
+
+    <!-- ─── Top Bar ─── -->
+    <div id="topbar">
+        <div class="logo">
+            <span class="dot"></span>Struggle Map
+        </div>
+        <nav class="page-nav">
+            <a href="index.html">Map</a>
+            <a href="about.html">About</a>
+            <a href="roadmap.html" class="active">Roadmap</a>
+        </nav>
+        <button id="theme-toggle" class="theme-toggle" type="button"
+                aria-label="Switch to light mode" aria-pressed="false" title="Switch to light mode">
+            <span class="theme-icon" aria-hidden="true">☀️</span>
+        </button>
+    </div>
+
+    <!-- ─── Main ─── -->
+    <main class="page-main">
+        <div class="page-wrap">
+
+            <header class="page-head">
+                <h1 class="page-title">Road <span class="accent">map</span></h1>
+                <p class="page-lede">
+                    Planned improvements and features for Struggle Map
+                </p>
+            </header>
+
+
+            <!-- ═══════════ BUG FIXES ═══════════ -->
+            <div class="section-head">
+                <h2>Bug Fixes</h2>
+                <span class="sec-count">2</span>
+            </div>
+
+            <div class="card">
+                <h3><span class="bullet">{</span> Fix filtering <span class="pill bug">Bug</span></h3>
+                <ul class="sub-list">
+                    <li>
+                        <strong>Category filter discards earlier entries.</strong>
+                        <span class="quote">
+                            Currently events only show their most recent entry, and the category of
+                            previous entries is discarded. Fixing this, so for example when you filter
+                            to ballots, it shows all events with ballots, without removing them, is the plan.
+                        </span>
+                    </li>
+                    <li>
+                        <strong>Date range filtering has the same issue.</strong>
+                        <span class="quote">
+                            Similar issue exists with date range filtering.
+                        </span>
+                    </li>
+                    <li>
+                        <strong>State filtering is unreliable.</strong>
+                        <span class="quote">
+                            Filtering by state also has issues on occasion.
+                        </span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3><span class="bullet">{</span> Improve UI <span class="pill bug">Bug</span></h3>
+                <ul class="sub-list">
+                    <li>
+                        <strong>AI sucks</strong>
+                        <span class="quote">
+                            Currently UI is very basic and drawing from “vibe coded” style (ew). Improving this so it’s not the case would be good
+                        </span>
+                    </li>
+                    <li>
+                        <strong>Use proper SVG’s instead of Emojis for symbols</strong>
+                    </li>
+                    <li>
+                        <strong>Fix Mobile Viewability</strong>
+                        <span class="quote">
+                            Mobile Mode Currently has major issues with readability and text
+                        </span>
+                    </li>
+                    <li>
+                        <strong>Fix Filter Usability</strong>
+                        <span class="quote">
+                            Filters are not very usable at the moment and would work better as a collapse menu
+                        </span>
+                    </li>
+                </ul>
+            </div>
+
+                        <!-- ═══════════ FEATURES ═══════════ -->
+            <div class="section-head">
+                <h2>Short Term Features</h2>
+                <span class="sec-count">2</span>
+            </div>
+
+            <div class="card done">
+                <h3><span class="bullet">{</span> Filtering by Union <span class="pill done">Done</span></h3>
+                <p class="quote">
+                    Currently not possible to filter entries by Union.
+                </p>
+            </div>
+
+            <div class="card done">
+                <h3><span class="bullet">{</span> Permanent links for Struggles <span class="pill done">Done</span></h3>
+                <p class="quote">
+                    Each Struggle now has a shareable URL using its action ID. Selecting a Struggle updates
+                    the link, and opening that link restores the selected Struggle and its details.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3><span class="bullet">{</span> Improve "types" for events <span class="pill planned">Planned</span></h3>
+                <p class="quote">
+Current event type list isn't that helpful. Could be good to improve this. Also remove key. Seems unnecessary. E.g. IEU publicises details of offer from the Vic. Catholic Ed. Auth. - Campaign Update (?)
+                </p>
+            </div>
+
+
+
+            <div class="card">
+                <h3><span class="bullet">{</span> Show events where other people wanted (Solidarity Actions?) <span class="pill planned">Planned</span></h3>
+                <p class="quote">
+                    Showing events where a union is calling for other people to join them to show up
+                    and join them and that being front and centre is important for the website.
+                </p>
+            </div>
+
+                        <div class="card">
+                <h3><span class="bullet">{</span> Improve Performance <span class="pill planned">Planned</span></h3>
+                <ul class="sub-list">
+                    <li>
+                        <strong>Serving of JS file</strong>
+                        <span class="quote">
+                            Currently all information is served up from one big data.js file. This works
+                    alright for now but as the amount of entries increase, it would be better to
+                    improve this by only serving up data from past month by default, and then letting
+                    people filter stuff as appropriate.
+                        </span>
+                    </li>
+                    <li>
+                        <strong>Slow Downs on mobile</strong>
+                        <span class="quote">
+                            On Desktop rendering is fine and fast, but I have notice some issues on mobile
+                        </span>
+                    </li>
+                    <li>
+                        <strong>Union Filtering</strong>
+                        <span class="quote">
+                             Currently unions are found by searching for individual strings and extracting them. Might be more dynamic, but costs performance. Makes more sense to just be an array of strings.                       
+                        </span>
+                    </li>
+                </ul>
+            </div>
+                                    <div class="card">
+                <h3><span class="bullet">{</span> Collaboration <span class="pill planned">Planned</span></h3>
+                <ul class="sub-list">
+                    <li>
+                        <strong>Allow reporting of actions</strong>
+                        <span class="quote">
+                            Currently there is a framework to report an event (Strike, lockout, Struggle e.t.c.),
+                    but server is not setup to handle requests. Setting up a way to handle the ability
+                    for people to file forms and then accept or reject if a Struggle is legitimate would
+                    be awesome.
+                        </span>
+                    </li>
+                    <li>
+                        <strong>Wiki integration</strong>
+                        <span class="quote">
+                                                This is more of a dream, but integrating with a media wiki instance which anyone
+                    can contribute to, and then tying links to each Struggle and also pulling information
+                    into each other would be awesome.
+                        </span>
+                    </li>
+                </ul>
+            </div>
+            <div class="section-head">
+                <h2>Long Term</h2>
+                <span class="sec-count">2</span>
+            </div>
+                        <div class="card">
+                <h3><span class="bullet">{</span> Drop AI from data ingestion <span class="pill planned">Collaboration</span></h3>
+                <p class="quote">
+                    Use collaboration features to stop using AI for data ingestion.
+                </p>
+            </div>
+                                    <div class="card">
+                <h3><span class="bullet">{</span> Link to Barcode/Product <span class="pill planned">Collaboration</span></h3>
+                <p class="quote">
+                    Allow scanning of a barcode product in a major retailer and show information about workers/factory. Enables solidatiy.
+                </p>
+            </div>
+            </div>
+
+
+
+            <a class="next-link" href="about.html">
+                <div>
+                    <div class="nl-label">Next</div>
+                    <div class="nl-title">About Struggle Map</div>
+                </div>
+                <div class="nl-arrow">→</div>
+            </a>
+
+        </div>
+    </main>
+
+    <!-- ─── Footer ─── -->
+    <footer id="site-footer">
+        <span><strong>Struggle Map</strong> — a project by schmilly</span>
+        <span class="footer-note">Sourced from Struggles reports &amp; FWC ballots</span>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Struggle Map</title>
+<meta name="description" content="What is Struggle Map? A mapping project for strikes, industrial action and workers' struggle across Australia.">
+
+<!-- Set theme before first paint to avoid a flash -->
+<script src="js/lightmode.js"></script>
+
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/info.css">
+</head>
+<body class="page">
+
+    <!-- ─── Top Bar ─── -->
+    <div id="topbar">
+        <div class="logo">
+            <span class="dot"></span>Struggle Map
+        </div>
+        <nav class="page-nav">
+            <a href="index.html">Map</a>
+            <a href="about.html" class="active">About</a>
+            <a href="roadmap.html">Roadmap</a>
+        </nav>
+        <button id="theme-toggle" class="theme-toggle" type="button"
+                aria-label="Switch to light mode" aria-pressed="false" title="Switch to light mode">
+            <span class="theme-icon" aria-hidden="true">☀️</span>
+        </button>
+    </div>
+
+    <!-- ─── Main ─── -->
+    <main class="page-main">
+        <div class="page-wrap">
+
+            <header class="page-head">
+                <h1 class="page-title"><span class="accent">About</span></h1>
+                <p class="page-lede">
+                    What is Struggle Map?
+                </p>
+            </header>
+
+            <!-- ═══════════ FAQ ═══════════ -->
+            <div class="section-head">
+                <h2>FAQ</h2>
+                <span class="sec-count">7</span>
+            </div>
+
+            <div class="card">
+                <h3>What is this?</h3>
+                <p class="quote">
+                    Struggles Map (name pending) is a mapping project by schmilly (<a href="https://schmilly.xyz/">schmilly.xyz</a>) to map out strikes, industrial actions, lock outs and other activities across so-called Australia, with potential future plans for more generally showing workers struggle and activism across Australia. The idea is to show people where and how workers are organising across the country and show that even locally it is happening.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Where do you get your information from?</h3>
+                <p class="quote">
+                    Information is mostly sourced from Struggles report and FWC ballots, as well as supplemental information from other sources when needed. That being said not all Struggle reports were used.
+                </p>
+                <p class="quote">
+                    I contacted (via Email) Struggle Report/Sarah Missen for permission and to check they're okay with their work being injested and shown in the way it is shown on this page. I have yet to hear back.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>How is the data processed?</h3>
+                <p class="quote">
+                    Each Struggle report and a collection of FWC filings is ingested into a JSON format via Deepseek. each entry is hand checked afterwards and also cleaned up and improved. AI is also unable to track long term strikes and Struggles so adding ID’s is all done manually, and additional sources as well as number of workers affected is added in manually. <br>
+                    <b> I am hoping to one day not use AI at all for this project, but instead rely on collaboration and hand crafted entries. </b>
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>How is this hosted?</h3>
+                <p class="quote">
+                    This is hosted on a laptop in my living room and pushed to the internet via a Cloudflare tunnel. This may cause down time and access issues. <br> Can also be accessed at <a href="https://schmilly.github.io/Struggle%20Map/">schmilly.github.io/Struggle Map/</a>
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Do you have future plans?</h3>
+                <p class="quote">
+                    Yes, <a href="./roadmap.html">I have a road map here</a>
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Are you affiliated with anyone?</h3>
+                <p class="quote">
+                    I am a member of a number of different left wing organisations, but are not active in any of them. However this project is in no way endorsed or supported by any of them, and any endorsement of an organisation or action from this website is purely personal.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Contact?</h3>
+                <p class="quote">
+                    Get in touch with me at <a href="mailto:schmilly@proton.me">schmilly@proton.me</a> if you have any thoughts, queries or questions.
+                </p>
+            </div>
+
+            <a class="next-link" href="roadmap.html">
+                <div>
+                    <div class="nl-label">Next</div>
+                    <div class="nl-title">Roadmap</div>
+                </div>
+                <div class="nl-arrow">→</div>
+            </a>
+
+        </div>
+    </main>
+
+    <!-- ─── Footer ─── -->
+    <footer id="site-footer">
+        <span><strong>Struggle Map</strong> — a project by schmilly</span>
+        <span class="footer-note">Sourced from Struggles reports &amp; FWC ballots</span>
+    </footer>
+
+</body>
+</html>
